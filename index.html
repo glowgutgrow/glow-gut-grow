@@ -1,29 +1,44 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Glow Gut &amp; Grow — Gut, Skin &amp; Growth</title>
+<title>Glow Gut &amp; Grow — The Glow Collection</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;margin:0;background:#071f16;color:#122}
-a{color:#0b3d2e}.hero{background:linear-gradient(135deg,#0b3d2e,#14684a 60%,#d4af37);color:#fff;padding:64px 20px 56px;text-align:center}
-.hero h1{font-size:52px;line-height:1.05;margin:0 0 14px}.hero h1 span{color:#ffe9a8}.hero p{font-size:20px;max-width:720px;margin:0 auto 24px;opacity:.95}
-.badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;letter-spacing:1px}
-.cta{display:inline-block;background:#ffd34d;color:#111;padding:16px 28px;border-radius:999px;text-decoration:none;font-weight:900;font-size:18px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.wrap{max-width:1020px;margin:0 auto;padding:28px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.card{background:#fff;border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.08);border-top:6px solid #d4af37}
-.card h2{margin:0 0 8px;color:#0b3d2e;font-size:26px}.price{font-size:28px;font-weight:900;color:#0b3d2e}.old{color:#888;text-decoration:line-through}.btn{display:inline-block;background:#0b3d2e;color:#fff;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:800;margin-top:14px}
-.trust{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:28px 0}.trust span{background:#fff;padding:10px 16px;border-radius:999px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.06)}
-footer{padding:28px;text-align:center;color:#666;font-size:13px;background:#f3f3ee}
-@media(max-width:600px){.hero h1{font-size:36px}}
+:root{--gold:#d4af37;--gold2:#ffd34d;--green:#0b3d2e;--dark:#071f16}
+*{box-sizing:border-box}body{font-family:Inter,system-ui,sans-serif;margin:0;background:#f8f5ee;color:#122}
+h1,h2{font-family:'Playfair Display',serif}
+nav{position:sticky;top:0;z-index:10;background:rgba(7,31,22,.92);backdrop-filter:blur(10px);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 24px}
+nav b{color:var(--gold2);letter-spacing:2px}nav a{color:#fff;text-decoration:none;font-weight:700;margin-left:18px}
+.hero{background:radial-gradient(900px 500px at 85% 0%,#ffd34d44,transparent),linear-gradient(160deg,#071f16,#0b3d2e 60%,#14684a);color:#fff;padding:90px 20px 80px;text-align:center}
+.hero h1{font-size:64px;line-height:.95;margin:16px 0}.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{font-size:21px;max-width:760px;margin:0 auto 28px;opacity:.94}
+.eyebrow{letter-spacing:4px;font-weight:800;color:var(--gold2);font-size:13px}
+.cta{display:inline-block;background:linear-gradient(90deg,#ffd34d,#ffb700);color:#111;padding:18px 36px;border-radius:999px;text-decoration:none;font-weight:900;font-size:19px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.cta2{display:inline-block;border:2px solid #fff;color:#fff;padding:16px 28px;border-radius:999px;text-decoration:none;font-weight:800;margin-left:12px}
+.wrap{max-width:1120px;margin:0 auto;padding:36px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:24px}
+.card{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.12);transition:transform .3s}.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:240px;object-fit:cover}.card .body{padding:28px}
+.card h2{margin:0 0 10px;font-size:30px;color:var(--green)}.price{font-size:32px;font-weight:900}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:15px 26px;border-radius:999px;text-decoration:none;font-weight:800;margin-top:16px;width:100%;text-align:center}
+.visual{height:240px;display:flex;align-items:center;justify-content:center;font-size:100px;background:linear-gradient(135deg,#5b2a86,#d4af37,#0b3d2e)}
+.section{padding:56px 20px;text-align:center}.section h2{font-size:44px;margin:0 0 12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1020px;margin:30px auto}.steps div{background:#fff;border-radius:20px;padding:26px;box-shadow:0 12px 30px rgba(0,0,0,.07)}
+.num{font-size:44px;font-weight:900;color:var(--gold)}
+.guarantee{background:var(--green);color:#fff;border-radius:28px;padding:44px 28px;text-align:center;max-width:1020px;margin:0 auto 40px}
+footer{padding:32px;text-align:center;color:#777;font-size:13px}
+@media(max-width:600px){.hero h1{font-size:42px}.cta2{display:block;margin:12px 0 0}}
 </style></head>
 <body>
-<div class="hero"><span class="badge">GLOW GUT &amp; GROW • HONEST LOOKS, NO HYPE</span>
-<h1>Glow from the gut out.<br><span>Feel better. Look better. Grow faster.</span></h1>
-<p>Three products I actually looked into — for gut &amp; skin, for oral health, and for growing on YouTube. Clear prices, real guarantees, no cure claims.</p>
-<a class="cta" href="#products">See the 3 products ↓</a></div>
-<div class="wrap"><div class="trust"><span>✓ 60-day guarantee on ProDentim &amp; PrimeBiome</span><span>✓ 30-day guarantee on TubeMagic</span><span>✓ Affiliate disclosure on every page</span></div>
-<div class="grid" id="products">
-<div class="card"><h2>🦷 ProDentim</h2><p><strong>Chewable oral probiotic — 1 a day.</strong><br>Supports gum health, fresh breath and a balanced mouth microbiome. Strawberry flavour.</p><p><span class="old">$69</span> <span class="price">$49–$69 / bottle</span><br>6 bottles: $49 each • 3 bottles: $59 each • 60-day guarantee</p><a class="btn" href="prodentim.html">Get ProDentim →</a></div>
-<div class="card"><h2>✨ PrimeBiome</h2><p><strong>Probiotic gummy — 1 a day.</strong><br>Supports gut health and healthy-looking skin. The gut–skin connection, in a gummy.</p><p><span class="old">$79</span> <span class="price">From $49 / bottle</span><br>3 bottles $207 • 6 bottles $294 • 60-day guarantee</p><a class="btn" href="primebiome.html">Get PrimeBiome →</a></div>
-<div class="card"><h2>▶️ TubeMagic</h2><p><strong>AI for YouTube creators.</strong><br>Titles, scripts, tags and descriptions in minutes — script a Short in about a minute.</p><p><span class="old">$97/mo</span> <span class="price">$47 / month</span><br>Or $497/year • 30-day guarantee</p><a class="btn" href="tubemagic.html">Get TubeMagic →</a></div>
-</div>
-<div style="background:#0b3d2e;color:#fff;border-radius:20px;padding:32px;margin-top:28px;text-align:center"><h2 style="margin-top:0">Not sure where to start?</h2><p>Start with the one that matches your goal today — gut &amp; skin, oral health, or YouTube growth. Every page shows the price and guarantee before you click buy.</p><a class="cta" href="prodentim.html">Start with ProDentim →</a></div>
-</div><footer>Affiliate disclosure: links on this site are affiliate links. I may earn a commission if you buy, at no extra cost to you.<br>These products support health — they do not diagnose, treat, cure or prevent any disease. Not medical advice.</footer></body></html>
+<nav><b>✦ GLOW GUT &amp; GROW</b><span><a href="prodentim.html">ProDentim</a><a href="primebiome.html">PrimeBiome</a><a href="tubemagic.html">TubeMagic</a></span></nav>
+<div class="hero"><div class="eyebrow">THE GLOW COLLECTION • EST. 2026</div>
+<h1>Glow from the<br><em>gut out.</em></h1>
+<p>Three products. One promise — clear prices, real guarantees, honest looks. No hype. No cure claims. Just the products I looked into, and the ones I would buy again.</p>
+<a class="cta" href="#products">Shop the Collection ↓</a><a class="cta2" href="prodentim.html">Start with ProDentim</a>
+<p style="font-size:14px;margin-top:18px">✓ 60-day guarantee &nbsp;•&nbsp; ✓ Secure checkout &nbsp;•&nbsp; ✓ From $49</p></div>
+<div class="wrap"><div class="grid" id="products">
+<div class="card"><img src="assets/prodentim.jpg" alt="ProDentim"><div class="body"><div class="eyebrow" style="color:#0b3d2e">ORAL HEALTH</div><h2>ProDentim</h2><p>Chewable oral probiotic, 1 a day. Supports gum health, fresh breath and a balanced mouth microbiome.</p><p><span class="price">$49–$69</span> / bottle<br><small>6 bottles $49 each • 60-day guarantee</small></p><a class="btn" href="prodentim.html">Discover ProDentim →</a></div></div>
+<div class="card"><div class="visual">✨🍇</div><div class="body"><div class="eyebrow" style="color:#5b2a86">GUT &amp; SKIN</div><h2>PrimeBiome</h2><p>Probiotic gummy, 1 a day. Supports gut health and healthy-looking skin — the gut–skin connection, in a gummy.</p><p><span class="price">From $49</span> / bottle<br><small>3 bottles $207 • 6 bottles $294 • 60-day guarantee</small></p><a class="btn" href="primebiome.html">Discover PrimeBiome →</a></div></div>
+<div class="card"><img src="assets/tubemagic.jpg" alt="TubeMagic"><div class="body"><div class="eyebrow" style="color:#b91c1c">YOUTUBE GROWTH</div><h2>TubeMagic</h2><p>AI titles, scripts, tags and descriptions in minutes. Script a Short in about a minute — post more, think less.</p><p><span class="price">$47</span> / month<br><small>Or $497/year • 30-day guarantee</small></p><a class="btn" href="tubemagic.html">Discover TubeMagic →</a></div></div>
+</div></div>
+<div class="section"><h2>How it works</h2><p>Simple. Honest. No 20-step funnel.</p><div class="steps"><div><div class="num">01</div><h3>Pick your goal</h3><p>Gut &amp; skin, oral health, or YouTube growth.</p></div><div><div class="num">02</div><h3>Read the honest look</h3><p>Price, guarantee and what it actually does — before you buy.</p></div><div><div class="num">03</div><h3>Buy with a guarantee</h3><p>60 days on ProDentim &amp; PrimeBiome, 30 days on TubeMagic.</p></div></div></div>
+<div class="guarantee"><h2 style="font-size:36px;margin:0 0 10px">Try it. If it’s not for you, the guarantee is there.</h2><p>Every product page shows the price and the guarantee before you click buy. That is the whole point of this site.</p><a class="cta" href="prodentim.html">Start with ProDentim →</a></div>
+<footer>Affiliate disclosure: links on this site are affiliate links. I may earn a commission if you buy, at no extra cost to you.<br>These products support health — they do not diagnose, treat, cure or prevent any disease. Not medical advice.</footer></body></html>
